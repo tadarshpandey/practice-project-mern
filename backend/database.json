@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "title": "Welcome to MERN! 🚀",
+    "content": "This is a live note loaded from your backend database! MERN connects MongoDB, Express, React, and Node.js seamlessly.",
+    "createdAt": "2026-05-24T17:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "title": "How Node + Express works ⚡",
+    "content": "Node.js runs our backend, while Express provides a routing system. When the frontend makes a fetch() call, Express intercepts it, queries the database, and returns JSON.",
+    "createdAt": "2026-05-24T17:05:00.000Z"
+  },
+  {
+    "id": "1779730253153",
+    "title": "My note",
+    "content": "This is a trial note!!!",
+    "createdAt": "2026-05-25T17:30:53.153Z"
+  }
+]
